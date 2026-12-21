@@ -16,6 +16,12 @@ The Icelandic chapter includes a local reader, a C17 evidence filter and
 five credited photographs. See the [chapter guide](kaflar/faerid/) for
 offline use, tests and individual image licences.
 
+## Leiðbeiningar og matarplan
+
+- [Sannprófun XYZ-gagna með tilbúnum dæmum](docs/validation/README.md)
+- [Prófa og bæta verkfærið á Linux](docs/linux/README.md)
+- [Fjögurra vikna matarplan og uppskriftir (drög í beiðni #2)](https://github.com/KrissiLittli/Opna-Saga/blob/8cce12f8fd340ceb29159fceddf962542539e052/matur/2026-11-05/README.md)
+
 ## XYZ coordinate check
 
 `check_xyz.py` reads a UTF-8 text file and checks that every data row contains
