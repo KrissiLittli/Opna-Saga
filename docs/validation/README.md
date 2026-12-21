@@ -19,20 +19,24 @@ aðgangslyklar eða nettenging eru nauðsynleg við keyrslu.
 
 ```sh
 python3 tools/check_xyz.py examples/valid.xyz
-python3 -m unittest discover -s tests -v
+python3 -m unittest discover -s tests -p test_check_xyz.py -v
 ```
 
 Fyrri skipunin skilar `'valid.xyz': OK — 3 points`. Seinni skipunin keyrir
-prófasafnið. Við yfirferð 5. nóvember 2026 stóðust öll níu prófin á
+öll XYZ-prófin. Við yfirferð 5. nóvember 2026 stóðust öll níu prófin á
 [útgáfu 04d94b3](https://github.com/KrissiLittli/Opna-Saga/commit/04d94b34aef68bfa66eb7d4527d00dc7df086421).
 
 ## Búa til eigið mótdæmi
 
-Þessi skipun býr til nýja skrá í vinnumöppunni:
+Eftirfarandi dæmi býr til tímabundna skrá með nafni sem kerfið velur.
 
 ```sh
-printf '1 2 NaN\n' > synthetic-invalid.xyz
-python3 tools/check_xyz.py synthetic-invalid.xyz
+(
+  skra=$(mktemp) || exit 2
+  trap 'rm -f -- "$skra"' EXIT
+  printf '1 2 NaN\n' > "$skra" || exit 2
+  python3 tools/check_xyz.py "$skra"
+)
 ```
 
 Verkfærið hafnar línunni og skilar útgöngukóða `1`. Það les skrána án þess að

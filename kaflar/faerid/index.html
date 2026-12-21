@@ -1,0 +1,206 @@
+<!doctype html>
+<html lang="is">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self' data:; style-src 'unsafe-inline'; script-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title>Færið og fóturinn · Opna Saga</title>
+<style>
+:root{color-scheme:dark;--bg:#0c191b;--p:#142628;--f:#f5efdE;--line:#395052;--gold:#f3bc7e;--blue:#a5dfd8}
+*{box-sizing:border-box}html{scroll-padding-top:1em}body{margin:0 auto;max-width:1220px;padding:0 clamp(17px,5vw,70px);background:var(--bg);font:17px/1.58 system-ui,sans-serif;color:var(--f)}
+h1,h2,h3,blockquote,.lead{font-family:Georgia,'Liberation Serif',serif;font-weight:400;text-wrap:balance}
+h1,h2,h3,p,figure{margin:0}h1{font-size:clamp(3.5rem,7.1vw,6.7rem);line-height:.99;letter-spacing:-.043em;margin:.2em 0 .32em}h2{font-size:clamp(2.25rem,4vw,3.7rem);line-height:1.08;letter-spacing:-.022em;margin:.25em 0 .5em}h3{font-size:1.85rem;line-height:1.1;margin:8px 0 14px}p+p{margin-top:.85em}p{max-width:69ch}
+nav,footer,.row,.tag{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:.65em}nav{padding:20px 0;font-size:.84rem;letter-spacing:.02em}nav div{display:flex;gap:18px;flex-wrap:wrap}a{color:var(--blue);text-underline-offset:.2em;text-decoration-thickness:1px}a:hover{color:var(--gold)}b,strong{font-weight:650}.brand,.tag{font:700 .76rem/1.4 system-ui,sans-serif;text-transform:uppercase;letter-spacing:.15em;color:var(--gold)}.brand{text-decoration:none}
+main>section,footer,header{padding:clamp(36px,5vw,64px) 0;border-top:1px solid var(--line)}
+header,.grid,.pair,.reader{display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:clamp(27px,4vw,62px)}header{padding-top:32px}.lead{font-size:clamp(1.35rem,2.4vw,1.85rem);color:#d2e0da;line-height:1.35}.lede{margin-bottom:1.5em}.pair{align-items:start;gap:32px}.grid{margin:20px 0}.grid+.grid{margin-top:3em}.grid:nth-of-type(even)>figure{order:2}
+figure{min-width:0}figure button{position:relative;cursor:zoom-in;overflow:hidden;padding:0;border:none;background:#071110;display:block;width:100%;border-radius:5px}
+figure img{width:100%;height:auto;max-height:545px;object-fit:contain;display:block}
+figure button:after{content:'＋  Stækka';position:absolute;bottom:9px;right:9px;background:#081515e6;border:1px solid #dcdcca52;padding:5px 9px;border-radius:4px;color:#fff;font-size:.8rem}
+figcaption,small,footer,.aside{font-size:.84rem;line-height:1.5;color:#bfd0ca}figcaption{margin-top:9px}
+button,select,.go{background:var(--p);color:var(--f);font:600 .94rem/1.3 system-ui,sans-serif;cursor:pointer;border:1px solid #557071;border-radius:5px;padding:.74em .95em}
+button:hover,.go:hover,summary:hover{border-color:var(--gold);color:var(--gold)}a:focus-visible,button:focus-visible,summary:focus-visible,select:focus-visible,input:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+.go{display:inline-block;background:var(--gold);color:#142628;margin-top:28px;text-decoration:none;border-color:var(--gold)}.go:hover{color:#101a1b;background:var(--f)}
+.panel,.reader{background:var(--p);padding:clamp(18px,3.2vw,38px);border-radius:7px;margin-top:26px}.reader{grid-template-columns:minmax(120px,1fr) 3fr}.glyph{text-align:center;color:var(--gold)}svg{display:block;width:min(100%,138px);height:auto;margin:auto}.glyph b{font:1.3rem Georgia,serif}.flip path{transform-origin:50% 50%}.flip.on path{transform:scaleX(-1)}
+summary{font-weight:600;cursor:pointer;color:var(--blue);padding:.8em 0}details{border-top:1px solid var(--line);margin-top:18px}details[open]{padding-bottom:.8rem}blockquote{font-size:clamp(1.65rem,3vw,2.3rem);line-height:1.25;color:var(--gold);margin:28px 0;padding-left:24px;border-left:2px solid var(--gold)}
+.filters{display:flex;gap:1em;flex-wrap:wrap;align-items:end;margin:25px 0 18px}label{display:grid;gap:4px;font-size:.86em}.filters output{margin-left:auto;align-self:center;color:var(--gold)}table{width:100%;border-collapse:collapse;text-align:left;font-size:.94rem}th,td{padding:.85rem .6rem;border-bottom:1px solid var(--line);vertical-align:top}th{color:var(--gold);font-weight:600}td:first-child{min-width:170px}td:last-child{width:43%}code{color:var(--gold)}
+dialog{background:#071010;color:var(--f);width:96vw;height:94dvh;max-width:96vw;max-height:94dvh;border:1px solid var(--line);padding:12px;border-radius:6px}dialog[open]{display:flex;flex-direction:column;gap:10px}dialog::backdrop{background:#010708e6}html:has(dialog[open]){overflow:hidden}dialog .view{flex:1;overflow:auto;min-height:0}.view img{display:block;margin:auto}dialog label{display:flex;align-items:center;gap:8px}input{accent-color:var(--gold);width:min(34vw,20em)}footer{align-items:baseline}ul{padding-left:1.2em}li+li{margin-top:.6em}pre{white-space:pre-wrap;overflow-wrap:anywhere;font-size:.81rem}
+@media(max-width:760px){body{font-size:16px}header,.grid,.pair,.reader{grid-template-columns:1fr}.grid:nth-of-type(even)>figure{order:0}.grid+.grid{margin-top:38px}figure img{max-height:65vh}.reader{gap:14px}.reader svg{width:74px}.filters{gap:10px}label,select{max-width:100%}nav{padding:15px 0}nav div{gap:12px}header{gap:26px}table,tbody,td,tr{display:block}thead{display:none}tr{padding:12px 0;border-top:1px solid var(--line)}td,td:last-child{width:auto;border:none;padding:3px 0}td:first-child{font-size:1.12em;font-weight:bold}td[data-key]:before{content:attr(data-key) "  ·  ";color:var(--gold)}.filters output{margin-left:0}.aside{margin-top:8px}}
+[hidden]{display:none!important}
+@media print{body{background:white;color:#111}nav,.go,button:not(.photo),.filters,dialog,figure button:after{display:none}figure,.panel,tr{break-inside:avoid}a,figcaption,.lead,.tag,small,th,blockquote{color:#111}.panel,.reader{background:none;border:1px solid #bbb}figure img{max-height:390px}section{break-before:auto}h2,h3{break-after:avoid}}
+</style>
+<nav id="efst"><a class="brand" href="#efst">Opna Saga &nbsp; / &nbsp; 01</a><div><a href="#steinar">Steinar</a><a href="#ord">Kvæði</a><a href="#linga">Rúnir</a><a href="#tafla">Samanburður</a></div></nav>
+<main>
+<header>
+<div><div class="tag">Úr báti á hafsbotn</div><h1>Færið og<br>fóturinn</h1>
+<p class="lead">Settu fingurinn á neðri brún bátsins og fylgdu henni. Rétt hjá miðjunni stendur hæll niður úr botninum.</p>
+<p>Þór dregur Miðgarðsorm á færi. Það tekur á. En hver sker á línuna og hvar spyrnir Þór við? Fimm steinar og þrír textar gefa ólík svör.</p>
+<a class="go" href="#steinar">Fylgdu færinu ↓</a></div>
+<figure><button type="button" class="photo" aria-label="Stækka mynd af Altunasteininum"><img src="myndir/altuna.jpg" width="960" height="987" alt="Þór með hamar á Altunasteininum. Einn fótur stendur niður úr bátnum og vísar til hægri."></button>
+<figcaption>Altuna í Upplöndum · U 1161 · 11. öld<br><a href="https://commons.wikimedia.org/wiki/File:Altunastenen_U_1161_%28Ra%C3%A4-nr_Altuna_42-1%29_Tors_fiskaf%C3%A4nge_0445.jpg">Gunnar Creutz · Wikimedia Commons · 0445</a> · <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a></figcaption></figure>
+</header>
+<section id="steinar"><div class="tag">01 &nbsp; / &nbsp; Svíþjóð · England · Danmörk</div>
+<h2>Hver heldur á hverju?</h2>
+<p class="lede">Á <a href="https://www.raa.se/kulturarv/runor-och-runstenar/runskolan/sprak-bilder-och-farg/">Altunasteininum</a> er hamar vinstra megin frá okkur séð og færi hægra megin. Einn fótur er sýnilegur í hliðarmyndinni. Skoðum nú tvo báta með tveimur mönnum um borð.</p>
+<div class="grid">
+<figure><button class="photo" aria-label="Stækka mynd frá Gosforth"><img src="myndir/gosforth.jpg" alt="Tvær mannverur í bát með mastur á milli sín og fiskar undir bátnum."></button>
+<figcaption>Gosforth 06 · Kumbraland · fyrri hluti 10. aldar<br><a href="https://norsemap.eu/s/main/media/4641">Elizabeth Trueman · NorseMap · NM-01397-IMG001</a> · <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></figcaption></figure>
+<div><h3>Öxin í Gosforth</h3><p>Finndu mastrið í miðjunni. Maðurinn vinstra megin heldur á færi sem liggur niður að dýrshöfði. Fjórir fiskar eru í kring. Sá hægra megin heldur um stafninn með annarri hendi og á öxi í hinni.</p>
+<p>Hamarinn er óljósari. Í <a href="https://chacklepie.com/ascorpus/catvol2.php?pageNum_urls=95&amp;totalRows_urls183=">bresku skráningunni</a> telja höfundar að hluturinn í hinni hendi veiðimannsins gæti verið hamar. Undir kilinum sést enginn fótur.</p>
+<details><summary>Sést öxin skera færið?</summary><p>Á myndinni sést maður með öxi. Hvort hann hyggst höggva á færið verður að ráða af samhengi. Þetta er sjálfstætt steinbrot í Maríukirkju í Gosforth. Stóri krossinn við kirkjuna er annað verk.</p></details></div></div>
+<div class="grid">
+<figure><button class="photo" aria-label="Stækka mynd frá Hørdum"><img src="myndir/hordum.jpg" alt="Rauðmerktar línur á Hørdumsteininum. Bátur efst og bogadregin lína neðan hans."></button><figcaption>Hørdum á Jótlandi · <a href="https://trap.lex.dk/H%C3%B8rdumbilledstenen">fannst í kirkjutröppu 1954</a><br><a href="https://samlinger.natmus.dk/do/asset/1299">Lennart Larsen · Nationalmuseet · DO-1299</a> · <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></figcaption></figure>
+<div><h3>Bogið áhald í Hørdum</h3><p>Hér er aftur fótur undir bátnum. Fylgdu færinu upp að höndunum. Hin veran lyftir bogadregnu áhaldi nærri línunni.</p>
+<p><a href="https://arkivthy.dk/images/Aarbog/2018/H%C3%B8rdums%20vikinger.pdf#page=1">Poul Mikkelsen og Charlotte Boje H. Andersen</a> lesa myndina sem öxi á lofti. <a href="https://escholarship.org/uc/item/1017z7d7">Erik Schjeide</a> bendir á að lögunin sé óvenjuleg, hvort sem um væri að ræða öxi eða hníf. Slitið milli færis og orms gerir okkur erfitt að greina hvar annað endar og hitt tekur við.</p></div></div>
+<aside class="panel"><h3>Gæti færið verið ár?</h3><p>Á fjórða steininum, <a href="https://gotlandicpicturestones.se.gotlandsmuseum.se/s/index/item/2068">Ardre VIII frá Gotlandi</a>, breikkar línan eins og árarblað. Skoðaðu myndsvið 17 í skrá safnsins. Ef þetta er ár eða stýri, hvaða vísbendingar eru þá eftir um veiðiferð Þórs?</p><p><a href="https://arkiv.sigtunamuseum.se/wp-content/uploads/2015/03/SD12-RW.pdf#page=6">Berðu steinana fjóra saman á mynd 3 í Situne Dei ↗</a></p></aside>
+</section>
+<section id="ord"><div class="tag">02 &nbsp; / &nbsp; Orðin um borð</div><h2>Hver skar á færið?</h2>
+<div class="pair"><article><h3>Hymir grípur agnsax</h3><p>Í <a href="https://openedda.is/gylfaginning/48/">48. kafla Gylfaginningar</a> fer Þór „báðum fótum gegnum skipit“ og spyrnir við hafsbotninn. Þegar hann lyftir hamrinum grípur Hymir beituhnífinn og heggur á færið við borðstokkinn. Þór kastar hamrinum á eftir orminum.</p></article>
+<article><h3>Ormurinn sekkur</h3><p>Í <a href="https://openedda.is/hymiskvida/">21.–24. erindi Hymiskviðu</a> beitir Þór uxahöfði, dregur orminn upp og slær hann með hamri. Ormurinn sekkur. Kvæðið lætur ósagt hvort færið hafi verið skorið eða fætur farið gegnum botninn.</p></article></div>
+<blockquote>„Vaðr lá Viðris arfa<br>vilgi slakr“</blockquote>
+<p><a href="https://heimskringla.no/wiki/Ragnarsdr%C3%A1pa_%28B1%29">Vísur eignaðar Braga gamla, 16 og 19</a> gefa okkur þriðju frásögnina. Færi Þórs var aldeilis strekkt. Síðar segir að maður hafi skorið á það. <a href="https://snl.no/Brage_Boddason">Bragi er talinn hafa verið uppi á 9. öld</a> en vísurnar eru varðveittar í yngri heimildum.</p>
+<aside class="panel"><div class="tag">Í landi &nbsp; / &nbsp; Eitt umdeilt skref</div><h3>Fór Þór gegnum gólfið?</h3>
+<p>Þegar Þór tekur á katli Hymis stendur í kvæðinu „ok í gegnum steig / golf niðr í sal“. Hvað gerist ef þú lest sögnina á tvo vegu?</p>
+<details><summary>Þór stígur niður úr gólfinu</summary><p><a href="https://research-repository.st-andrews.ac.uk/bitstream/handle/10023/13233/AndrewHagenMPhilThesis.pdf?sequence=2#page=76">Andrew Hagen</a> sér hliðstæðu við fótinn í gegnum bátinn. Í bæði skiptin lætur undirlagið undan þegar Þór tekur á af fullum krafti.</p></details>
+<details><summary>Þór spyrnir katlinum eftir gólfinu</summary><p><a href="https://gripla.arnastofnun.is/gripla/en/article/download/270/336/336#page=12">Ursula Dronke í Griplu XIV, bls. 58–59</a>, les setninguna þannig að Þór sparki katlinum eftir salnum. Þá er gólfið heilt. Erindið er númer 34 í Open Edda og 35 hjá Dronke.</p></details></aside>
+</section>
+<section id="linga"><div class="tag">03 &nbsp; / &nbsp; Linga · Sö 352 · Svíþjóð</div>
+<h2>Tvö strik við augun</h2>
+<div class="grid">
+<figure><button class="photo" aria-label="Stækka nærmynd af rúnadýrinu"><img src="myndir/smatt.jpg" alt="Hægra rúnadýrið fyrir og eftir að risturnar voru merktar upp. Tvö stutt lárétt strik liggja út frá augunum."></button><figcaption>Hægri ormurinn fyrir og eftir uppmálun.<br><a href="https://k-blogg.se/2023/02/13/lingastenen-med-nya-ogon/">Magnus Källström · Riksantikvarieämbetet</a> · <a href="https://www.raa.se/om-webbplatsen/bildlicenser/">CC BY</a></figcaption></figure>
+<div><p>Byrjaðu hægra megin á myndinni. Sérðu stuttu strikin út frá augunum? Færðu þig svo yfir á vinstri myndina og leitaðu á sama stað.</p>
+<p>Þegar Magnus Källström fór yfir steininn árið 2023 sá hann þessi strik við augun á báðum rúnadýrunum. Þau vantaði í fyrri uppmálun. Svo fletti hann upp í gamalli bók.</p>
+<p><a href="https://k-blogg.se/wp-content/uploads/2023/02/So-352-Hermelin-ATA-1024x618.jpg">Olof Hermelin hafði teiknað strikin árið 1875 ↗</a></p></div></div>
+<div class="grid">
+<figure><button class="photo" aria-label="Stækka framhlið Lingasteinsins"><img src="myndir/fram.jpg" alt="Framhlið Lingasteinsins fyrir og eftir uppmálun. Kross liggur eftir miðju og skip fyrir neðan hann."></button><figcaption>Á hægri myndinni sést krossinn eftir miðjum steininum.<br><a href="https://k-blogg.se/2023/02/13/lingastenen-med-nya-ogon/">Magnus Källström · Riksantikvarieämbetet</a> · <a href="https://www.raa.se/om-webbplatsen/bildlicenser/">CC BY</a></figcaption></figure>
+<div><h3>Þriðja höfuðið</h3><p>Nú skaltu skoða neðsta hluta steinsins. Milli ormanna er skip. Frá því liggur bogadregin lína að litlu höfði með tveimur útskotum. Þar hafa menn ýmist séð akkeri eða uxahöfuð á færi Þórs.</p>
+<p>Á rúnadýrunum tveimur standa líka strik út frá augunum. Hvernig getum við þá verið viss um að útskotin á þriðja höfðinu séu horn? <a href="https://k-blogg.se/2023/02/13/lingastenen-med-nya-ogon/">Källström vekur athygli á líkindunum.</a> Spurningin um beituna stendur opin.</p></div></div>
+<div class="reader">
+<div class="glyph">
+<svg id="rune" class="flip" viewBox="0 0 100 160" role="img" aria-label="Einföld teikning af a-rún"><path d="M50 10V150 M17 108L83 52" stroke="currentColor" stroke-width="6" fill="none" stroke-linecap="round"/></svg>
+<b id="key">a</b></div>
+<div><div class="tag">Lestraræfing</div><h3>Hvað stendur í krossinum?</h3>
+<p>Byrjaðu við fót krossins á framhliðinni. Þar er <b>b</b>. Rúnirnar deila sama lóðrétta stafnum og lesast upp eftir honum. Önnur hver er spegluð. Síðasta rúnin lítur út eins og <b>a</b>.</p>
+<p><button id="flip" aria-pressed="false">Spegla síðustu rúnina</button></p>
+<p id="answer" aria-live="polite">Hvernig breytist hallinn á skástrikinu?</p>
+<p class="aside">Teikningin sýnir aðeins stefnu strikanna. <a href="https://k-blogg.se/2023/02/13/lingastenen-med-nya-ogon/">Lestrarlykill Magnusar Källström</a></p></div></div>
+<details><summary>Lesa lausnina og skoða hina hlið steinsins</summary><p>Spegluð a-rún gefur <b>n</b> og þá fæst <b>bruþur sin</b>, „bróður sinn“. Á bakhliðinni má lesa nafnið Dísa, <b>tisa</b>, og síðar <b>sina</b>. Orðið á undan <b>sina</b> er horfið. Bæði „syni sína“ og „dóttur sína“ hafa verið nefnd. Hvorugt er öruggur lestur.</p><p><a href="https://k-blogg.se/wp-content/uploads/2023/02/So-352-bada-sidor-ur-Skansens-runstenar-1024x709.jpg">Sjáðu báðar hliðar með toppstykkinu á eldri myndum ↗</a></p></details>
+<aside class="panel">
+<div class="tag">Heimildarýni &nbsp; / &nbsp; Toppurinn sem hvarf</div>
+<h3>Þrjár myndir og ein teikning</h3>
+<p>Horfðu á efri brún steinsins á <a href="https://www.raa.se/runinskrifter/sri_sodermanland_b03_h03_plansch_2.pdf#page=39">myndablaði 180 í Södermanlands runinskrifter frá 1933</a>. Hvers vegna er steinninn hærri á miðmyndinni?</p>
+<details><summary>Lesa myndatextann með eigin augum</summary>
+<p><strong>Vinstra megin</strong> sést steinninn án litunar. <strong>Í miðjunni</strong> hafa menn merkt risturnar og fellt inn teikningu af toppstykkinu eftir ljósmynd frá 1897. <strong>Hægra megin</strong> er sjálf ljósmyndin af rúnunum á toppstykkinu, tekin ofan frá árið 1897. Á næsta myndablaði sést teiknað viðbótarstykki á bakhliðinni líka.</p>
+<p><a href="https://www.diva-portal.org/smash/get/diva2:1233391/FULLTEXT01.pdf#page=15">Mynd 4 hjá Erik Brate</a> sýnir framhliðina og <a href="https://www.diva-portal.org/smash/get/diva2:1233391/FULLTEXT01.pdf#page=19">mynd 5</a> bakhliðina. Í textanum á bls. 11 segir Brate að toppurinn sé í geymslu. Í <a href="https://www.runforum.nordiska.uu.se/kalendarium/runrad-118/">erindi við Uppsalaháskóla árið 2023</a> er enn talað um horfið toppstykki.</p></details>
+<details><summary>Sagði steinninn að maður hefði fallið í víking?</summary>
+<p>Í <a href="https://www.diva-portal.org/smash/get/diva2:1233391/FULLTEXT01.pdf#page=18">Skansens runstenar, bls. 12–13</a>, skoðaði Brate þann möguleika að maður hefði dáið erlendis í víking. Hann setti spurningarmerki við bæði ferðina og dánarstaðinn í niðurstöðu sinni.</p>
+<p>Hann horfði til annars steins, <a href="https://www.runesdb.de/en/find/5632">Vg 61 í Härlingstorp, áður L 1351</a>. Þar stendur <code>i : uikiku</code>, „í víkingu“. Það eru orðin sem við vildum geta lesið á Lingasteininum. Þau eru skráð á <em>hinum</em> steininum. Á Linga er þessi viðbót tilgáta.</p>
+</details>
+<p class="aside">Sjá einnig <a href="https://runor.raa.se/inscription?id=3f9b9745-b487-4122-be39-c8eae3e0bb94">skráningu Sö 352 í Runor</a>. Í umrituninni er toppurinn §B, <b>[tuþr uu…]</b>, og bakhliðin §C. Lýsingin neðar á sömu síðu vísar hins vegar til §C sem topps. <a href="https://uu.diva-portal.org/smash/get/diva2%3A311050/FULLTEXT03.pdf#page=139">Marco Bianchi, bls. 139–140</a>, greinir fletina að með heitum þeirra. <a href="https://www.raa.se/runinskrifter/sri_sodermanland_b03_h04_text_3b.pdf#page=32">Samanburður á bls. 344 í Södermanlands runinskrifter</a> sýnir að menn greindi á um síðustu rúnina. Heimildirnar sem hér voru skoðaðar staðfesta ekki að stykkið hafi fundist aftur.</p>
+</aside>
+</section>
+<section id="tafla"><div class="tag">04 &nbsp; / &nbsp; Fimm steinar og þrír textar</div>
+<h2>Hvaða heimildir passa saman?</h2>
+<p>Veldu „Einn sýnilegur“ og skoðaðu hvað gerist þegar þú velur líka „Já“. Þú getur smellt á heiti hverrar heimildar til að athuga lesturinn.</p>
+<div class="filters">
+<label>Fótur gegnum bátinn<select id="fotur"><option value="">Allar heimildir</option><option value="einn">Einn sýnilegur</option><option value="badir">Báðir nefndir</option><option value="osynilegur">Sést ekki</option><option value="onefndur">Ekki nefndur</option><option value="ovist">Óvíst</option></select></label>
+<label>Skorið á færið<select id="skurdur"><option value="">Allar heimildir</option><option value="ja">Já</option><option value="osynilegur">Sést ekki</option><option value="onefndur">Ekki nefnt</option><option value="ovist">Óvíst</option></select></label>
+<button id="reset">Sýna allt</button><output id="count" aria-live="polite"></output></div>
+<table aria-label="Heimildir um fót í bátsbotni og skurð á færi"><thead><tr><th>Heimild</th><th>Fótur</th><th>Skorið á færið</th><th>Athugun</th></tr></thead>
+<tbody>
+<!-- ROWS -->
+<tr data-id="altuna" data-f="einn" data-s="osynilegur"><td><a href="https://commons.wikimedia.org/wiki/File:Altunastenen_U_1161_%28Ra%C3%A4-nr_Altuna_42-1%29_Tors_fiskaf%C3%A4nge_0445.jpg">Altuna · U 1161</a></td><td data-key="Fótur">Einn sýnilegur</td><td data-key="Skurður">Sést ekki</td><td>Fótur skagar niður undir byrðinginn.</td></tr>
+<tr data-id="gosforth" data-f="osynilegur" data-s="osynilegur"><td><a href="https://chacklepie.com/ascorpus/catvol2.php?pageNum_urls=95&amp;totalRows_urls183=">Gosforth · 06</a></td><td data-key="Fótur">Sést ekki</td><td data-key="Skurður">Sést ekki</td><td>Öxi er á lofti. Ekki sést högg í færið.</td></tr>
+<tr data-id="hordum" data-f="einn" data-s="ovist"><td><a href="https://arkivthy.dk/images/Aarbog/2018/H%C3%B8rdums%20vikinger.pdf#page=1">Hørdum</a></td><td data-key="Fótur">Einn sýnilegur</td><td data-key="Skurður">Óvíst</td><td>Bogið áhald er nærri færinu. Slit torveldar lestur.</td></tr>
+<tr data-id="ardre" data-f="osynilegur" data-s="ovist"><td><a href="https://gotlandicpicturestones.se.gotlandsmuseum.se/s/index/item/2068">Ardre VIII · GP 21</a></td><td data-key="Fótur">Sést ekki</td><td data-key="Skurður">Óvíst</td><td>Línan gæti verið ár eða stýri. Myndefnið er umdeilt.</td></tr>
+<tr data-id="linga" data-f="ovist" data-s="ovist"><td><a href="https://k-blogg.se/2023/02/13/lingastenen-med-nya-ogon/">Linga · Sö 352</a></td><td data-key="Fótur">Óvíst</td><td data-key="Skurður">Óvíst</td><td>Akkeri eða beita undir skipinu? Tenging við Þór er tilgáta.</td></tr>
+<tr data-id="bragi" data-f="onefndur" data-s="ja"><td><a href="https://heimskringla.no/wiki/Ragnarsdr%C3%A1pa_%28B1%29">Vísur eignaðar Braga</a></td><td data-key="Fótur">Ekki nefndur</td><td data-key="Skurður">Já</td><td>Í 16. og 19. vísu þessarar útgáfu er lýst strekktri línu og skurði.</td></tr>
+<tr data-id="hymir" data-f="onefndur" data-s="onefndur"><td><a href="https://openedda.is/hymiskvida/">Hymiskviða · 21–24</a></td><td data-key="Fótur">Ekki nefndur</td><td data-key="Skurður">Ekki nefnt</td><td>Þór slær með hamri. Ormurinn sekkur í sjóinn.</td></tr>
+<tr data-id="gylfi" data-f="badir" data-s="ja"><td><a href="https://openedda.is/gylfaginning/48/">Gylfaginning · 48</a></td><td data-key="Fótur">Báðir nefndir</td><td data-key="Skurður">Já</td><td>Þór spyrnir báðum fótum gegnum skipið. Hymir grípur agnsax.</td></tr>
+<!-- END -->
+</tbody></table>
+<p id="empty" hidden>Engin heimild í þessu litla safni uppfyllir bæði skilyrðin. Prófaðu að breyta öðru þeirra.</p>
+<p class="aside" style="margin-top:20px">„Sést ekki“ lýsir myndinni. „Ekki nefnt“ lýsir textanum. Hvort tveggja skilur eftir þann möguleika að atburðurinn hafi tilheyrt sögunni. „Óvíst“ merkir að túlkun atriðisins eða tengslin við Þór eru óljós. Taflan er lestur átta valinna heimilda og nær eingöngu til bátsferðarinnar.</p>
+<details><summary>Heimildir, ljósmyndir og endurnotkun</summary>
+<p>Heimildatenglar, safnaskrár og fræðigreinar eru við hverja athugun. Ljósmyndir fylgja kaflanum og tenglarnir vísa út á netið. Hægt er að stækka myndirnar án nettengingar.</p>
+<ul><li>Gunnar Creutz, Altuna U 1161, Tors fiskafänge 0445. Vefstærð frá Wikimedia Commons, 960 px. <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>.</li>
+<li>Elizabeth Trueman, Gosforth, NorseMap NM-01397-IMG001 og Lennart Larsen, Hørdum, Nationalmuseet DO-1299. Báðar undir <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>.</li>
+<li>Magnus Källström, tvær samanburðarmyndir af Lingasteininum í <a href="https://k-blogg.se/2023/02/13/lingastenen-med-nya-ogon/">Lingastenen med nya ögon</a>. Höfundur merkir báðar <a href="https://www.raa.se/om-webbplatsen/bildlicenser/">CC BY</a> án útgáfunúmers.</li></ul>
+<p>Ljósmyndaskrár eru óbreyttar frá tilgreindum vefútgáfum og halda eigin leyfum. Við endurnotkun þarf að halda upplýsingum um höfunda, heimildir og leyfi til haga og tilgreina breytingar. Um aðlögun mynda með BY-SA gilda skilmálar um sambærilegt leyfi.</p>
+<p>Nýr texti, tafla og kóði fylgja MIT-leyfi Opnu Sögu. Ljósmyndir, tilvitnanir og tengt efni annarra eru undanskilin því leyfi.</p>
+<pre id="mit">
+MIT License
+
+Copyright (c) 2026 Okkar-Saga contributors
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+</pre></details>
+</section>
+</main>
+<footer><a href="#efst">↑ Aftur að bátnum</a><a href="https://github.com/KrissiLittli/Opna-Saga/tree/main/kaflar/faerid">Opna Saga · Gögn og kóði ↗</a></footer>
+<dialog aria-label="Stækkun ljósmyndar">
+<div class="row"><label>Stækkun <input type="range" min="1" max="5" step=".25" value="1" id="zoom"></label><button id="close">Loka ×</button></div>
+<div class="view"></div><small id="caption"></small></dialog>
+<script>
+'use strict';
+const byId=id=>document.getElementById(id);
+const feet=byId("fotur"), cuts=byId("skurdur"), rows=[...document.querySelectorAll('tbody tr')];
+function filter(){
+ let n=0;
+ for(const row of rows){
+  row.hidden=!!((feet.value&&feet.value!==row.dataset.f)||(cuts.value&&cuts.value!==row.dataset.s));
+  if(!row.hidden)n++;
+ }
+ byId('count').textContent=n+' af '+rows.length;
+ byId('empty').hidden=n!==0;
+}
+feet.onchange=cuts.onchange=filter;
+byId('reset').onclick=()=>{feet.value=cuts.value='';filter()};
+filter();
+byId('flip').onclick=()=>{
+ const on=byId('rune').classList.toggle('on');
+ byId('rune').setAttribute('aria-label',on?'Einföld teikning af n-rún':'Einföld teikning af a-rún');
+ byId('key').textContent=on?'n':'a';
+ byId('flip').setAttribute('aria-pressed',String(on));
+ byId('flip').textContent=on?'Spegla til baka':'Spegla síðustu rúnina';
+ byId('answer').textContent=on?'Nú hallar strikinu eins og í n-rún. Lesturinn verður bruþur sin, „bróður sinn“.':'Hvernig breytist hallinn á skástrikinu?';
+};
+const dlg=document.querySelector('dialog'), view=dlg.querySelector('.view'), scale=byId('zoom');
+function fit(initial){
+ const im=view.firstElementChild;
+ if(!im||!im.naturalWidth)return;
+ const x=initial ? 0.5 : (view.scrollLeft+view.clientWidth/2)/view.scrollWidth;
+ const y=initial ? 0.5 : (view.scrollTop+view.clientHeight/2)/view.scrollHeight;
+ const w=Math.min(view.clientWidth,view.clientHeight*im.naturalWidth/im.naturalHeight);
+ im.style.width=Math.floor(w*scale.value)+'px';
+ view.scrollLeft=x*view.scrollWidth-view.clientWidth/2;
+ view.scrollTop=y*view.scrollHeight-view.clientHeight/2;
+}
+for(const b of document.querySelectorAll('.photo')){
+ b.onclick=()=>{
+  const im=b.querySelector('img').cloneNode();
+  im.removeAttribute('width');im.removeAttribute('height');im.onload=()=>fit(true);
+  byId('caption').textContent=b.nextElementSibling.innerText.replace(/\n/g,' · ');
+  scale.value=1;view.replaceChildren(im);dlg.showModal();fit(true);
+ };
+}
+byId('close').onclick=()=>dlg.close();
+scale.oninput=()=>fit(false);
+window.addEventListener('resize',()=>{if(dlg.open)fit(false)});
+</script>
+</html>

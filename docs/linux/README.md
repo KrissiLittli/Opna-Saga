@@ -7,7 +7,7 @@ gögnum. Það krefst Python 3.10 eða nýrra og notar aðeins staðalsafnið.
 
 ```sh
 python3 --version
-python3 -m unittest discover -s tests -v
+python3 -m unittest discover -s tests -p test_check_xyz.py -v
 python3 tools/check_xyz.py examples/valid.xyz
 python3 tools/check_xyz.py examples/invalid.xyz
 ```
@@ -17,7 +17,7 @@ Gilda dæmið skilar `'valid.xyz': OK — 3 points` og útgöngukóða `0`.
 Það er ætlað mótdæmi. Kóði `2` merkir notkunar-, skráaraðgangs- eða
 UTF-8-villu. Verkfærið les inntakið án þess að breyta því.
 
-## Sannreynd Linux keyrsla
+## Sannreynd Linux-keyrsla
 
 Prófað 5. nóvember 2026 með opinberum skrám frá
 [commit 04d94b3](https://github.com/KrissiLittli/Opna-Saga/commit/04d94b34aef68bfa66eb7d4527d00dc7df086421).
@@ -44,7 +44,7 @@ aðili endurtekið keyrsluna án aðgangs að þínum gögnum.
 
 Prófaðu fyrst [núverandi dæmi](../../examples/valid.xyz). Ef villan kemur aðeins
 fram með þínu inntaki skaltu minnka það í fáar tilbúnar línur sem endurskapa
-sama hegðun. Skráðu nákvæmlega hvað þessi prófun sýnir.
+sömu hegðun. Skráðu nákvæmlega hvað þessi prófun sýnir.
 
 Settu lagfæringu í sér grein og bættu við prófi í
 [tests/test_check_xyz.py](../../tests/test_check_xyz.py) sem sýnir vandann áður

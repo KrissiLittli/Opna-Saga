@@ -1,13 +1,26 @@
 # Opna-Saga
 
-Small, independent open-source tools from Okkar-Saga. Each tool has a narrow
-purpose, synthetic examples, and tests. This repository starts with one tool.
+Small, independent open-source tools and public learning materials from
+Okkar-Saga. Each tool has a narrow purpose and tests.
+
+## Færið og fóturinn
+
+[Lesa kaflann og sjá ljósmyndirnar](kaflar/faerid/README.md) ·
+[Heimildir í töflu](kaflar/faerid/vitni.tsv)
+
+Fimm steinar og þrír textar segja frá veiðiferð Þórs með ólíkum hætti.
+Skoðaðu myndir, speglaðu rún og berðu saman heimildir í vafra án nettengingar.
+Með fylgir lítið C17-forrit sem leitar í sömu töflu.
+
+The Icelandic chapter includes a local reader, a C17 evidence filter and
+five credited photographs. See the [chapter guide](kaflar/faerid/) for
+offline use, tests and individual image licences.
 
 ## Leiðbeiningar og matarplan
 
 - [Sannprófun XYZ-gagna með tilbúnum dæmum](docs/validation/README.md)
 - [Prófa og bæta verkfærið á Linux](docs/linux/README.md)
-- [Fjögurra vikna matarplan og allar uppskriftir](https://github.com/KrissiLittli/Opna-Saga/blob/matur-2026-11-05/matur/2026-11-05/README.md)
+- [Fjögurra vikna matarplan og uppskriftir (drög í beiðni #2)](https://github.com/KrissiLittli/Opna-Saga/blob/8cce12f8fd340ceb29159fceddf962542539e052/matur/2026-11-05/README.md)
 
 ## XYZ coordinate check
 
@@ -58,7 +71,7 @@ is recorded in [VALIDATION.json](VALIDATION.json).
 
 Fyrsta verkfærið prófar XYZ-textaskrá: þrjár endanlegar tölur í hverri gagnalínu.
 Það finnur meðal annars NaN/inf og rangan hnitafjölda án þess að breyta skránni.
-Öll sýnigögn hér eru tilbúin. Staðsetning, hnitakerfi og mælinákvæmni þurfa
+Öll XYZ-sýnigögn eru tilbúin. Staðsetning, hnitakerfi og mælinákvæmni þurfa
 sjálfstæða sannprófun.
 
 ## Contributing
@@ -74,6 +87,5 @@ repository's scope.
 The original code, documentation, tests, and synthetic examples in this
 repository are licensed under [MIT](LICENSE). This starts a fresh history with
 an explicit file list; it contains no imported research archive, model weights,
-or prior repository history. The license applies to this repository's files.
-
-
+or prior repository history. Third-party photographs, quotations and linked material keep their own terms.
+See [photograph credits](kaflar/faerid/README.md#ljósmyndir) before reuse.
